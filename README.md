@@ -16,7 +16,7 @@ dsh plugin --profile web add ./dsh-svg-check-0.1.0.tgz
 dsh web
 ```
 
-打开 Web 客户端的命令输入，试试这两条：
+打开 Web 客户端的命令输入，键入 `/svg-check` 并选中菜单项，再粘贴空格及 SVG 内容后发送：
 
 ```text
 /svg-check <svg><g><rect id="r"/><text>标题</text></g></svg>
@@ -24,6 +24,10 @@ dsh web
 ```
 
 第一条返回 3 个根下元素、深度 3 和无重复 ID。第二条报告重复 ID `a`。格式错误、非 SVG 根和过大输入会返回错误。粘贴内容上限为 256 KiB，解析器拒绝 DTD。检查范围是 XML 结构与 ID，样式和渲染由 SVG 工具验证。
+
+在隔离的 Web profile 中安装打包产物，两条命令均返回了预期结果。验证时使用本机模型请求计数端点，两条命令合计触发 0 次模型请求。若初始会话还未显示命令回执，可从侧栏打开当前会话查看。
+
+[命令菜单](docs/web-command-menu.png) · [正常返回](docs/web-valid-svg.png) · [重复 ID 返回](docs/web-duplicate-ids.png)
 
 ## 可复现验证
 
