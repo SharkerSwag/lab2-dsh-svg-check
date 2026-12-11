@@ -7,7 +7,8 @@
   "files": [
     "dist",
     "cordis.patch.yml",
-    "README.md"
+    "README.md",
+    "docs"
   ],
   "keywords": [
     "dsh-plugin",
@@ -33,5 +34,9 @@
   "devDependencies": {
     "@types/node": "24.19.2",
     "typescript": "5.9.3"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/SharkerSwag/lab2-dsh-svg-check.git"
   }
 }
